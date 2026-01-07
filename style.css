@@ -1,0 +1,139 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f8f8f8;
+  color: #111;
+}
+
+
+.main-header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  padding: 20px 40px;
+  background: rgba(237, 116, 10, 0.287);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+}
+
+.logo {
+  font-weight: 900;
+  font-size: 24px;
+}
+
+.logo span {
+  color: #ff4d4d;
+}
+
+.nav-links a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+}
+
+
+.hero {
+  min-height: 100vh;
+  padding-top: 120px;
+  position: relative;
+}
+
+
+.hero-one {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-bg-text span {
+  position: absolute;
+  font-size: clamp(5rem, 15vw, 14rem);
+  font-weight: 900;
+  color: rgba(6, 90, 51, 0.374);
+}
+
+.hero-bg-text span:nth-child(1) { top: 5%; left: 5%; }
+.hero-bg-text span:nth-child(2) { top: 20%; right: 10%; }
+.hero-bg-text span:nth-child(3) { bottom: 15%; left: 10%; }
+.hero-bg-text span:nth-child(4) { bottom: 5%; right: 5%; }
+
+.hero-center-text {
+  text-align: center;
+  z-index: 2;
+}
+
+.hero-center-text h1 {
+  font-size: 4rem;
+  font-weight: 900;
+}
+
+.hero-center-text p {
+  font-size: 1.2rem;
+  color: #090e0b;
+}
+
+
+.hero-two {
+  background: #fff;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  min-height: 100vh;
+  padding: 0 8%;
+  position: relative;
+}
+
+
+.hero-text {
+  z-index: 3;
+}
+
+.hero-text .intro {
+  font-size: 1rem;
+  color: #0f0c0c;
+  margin-bottom: 10px;
+}
+
+.hero-text h2 {
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 900;
+  line-height: 1;
+}
+
+.hero-text h2 span {
+  color: transparent;
+  -webkit-text-stroke: 1px #130c0c;
+}
+
+.hero-text .description {
+  max-width: 500px;
+  margin: 30px 0;
+  color: #042e18;
+}
+
+
+.hero-photo {
+  position: relative;
+  z-index: 1;
+  pointer-events: none; 
+}
+
+.hero-photo img {
+  width: 420px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;     
+  border-radius: 100%;       
+  object-fit: cover;       
+  filter: original(100%);
+  transform: translateX(-80px);
+}
